@@ -36,7 +36,7 @@ is being compiled without HDF5 support.
     cd USD
     git checkout lca_win_ip
     cd ..
-  git clone https://github.com/vfxpro99/usd-build-club.git
+  git clone https://github.com/LightChaserAnimationStudio/lca-usd-build.git
   mkdir stage
   cd stage
   ..\usd-build-club\build-prerequisites-windows.cmd
@@ -63,9 +63,9 @@ only *release* option works.
 
 In the project directory -
 ```
-  git clone https://github.com/vfxpro99/usd-build-club.git
+  git clone https://github.com/LightChaserAnimationStudio/lca-usd-build.git
   mkdir stage
   cd stage
-  ..\usd-build-club\build-windows.cmd prereq release
+  ..\usd-build-club\build-system-windows.cmd prereq release
 ```
 
