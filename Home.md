@@ -1,3 +1,3 @@
 Welcome to the lca-usd-build wiki!
 
-Light Chaser Animation \(^o^)/
+Light Chaser Animation \\(^o^)/
