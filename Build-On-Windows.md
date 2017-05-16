@@ -32,26 +32,18 @@ is being compiled without HDF5 support.
 ```
   mkdir Projects
   cd Projects
-    git clone https://github.com/PixarAnimationStudios/USD.git
+    git clone https://github.com/LightChaserAnimationStudio/USD.git
     cd USD
-    git checkout dev_win_ip
+    git checkout lca_win_ip
     cd ..
   git clone https://github.com/vfxpro99/usd-build-club.git
   mkdir stage
   cd stage
   ..\usd-build-club\build-prerequisites-windows.cmd
-  ..\usd-build-club\configure-windows.cmd
+  ..\usd-build-club\build-cmake-windows.cmd
   cd prereq\build\USD
   cmake --build . --target install --config Release -- /maxcpucount:16
 ```
-
-For debug builds (at least currently), OpenSubdiv must be compiled in debug config (edit OpenSubdiv.cmd) and two files must be edited in the USD source directory:
-
-cmake/defaults/msvcdefaults.cmake
-  - uncomment add_definitions("/DTBB_USE_DEBUG=1")
-
-cmake/defaults/Packages.cmake
-  - line 45: set(TBB_USE_DEBUG_BUILD ON)
 
 Using the install:
  1. Add [PATH TO STAGE]\local\bin to %PATH%
